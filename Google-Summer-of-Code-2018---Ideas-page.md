@@ -1,13 +1,13 @@
-Welcome to the Cloudlibz GSoC Ideas page!
+# Welcome to the Cloudlibz GSoC Ideas page!
 
-NodeCloud
+## NodeCloud
 
-1. Re-write the core architecture
+**1. Re-write the core architecture**
   * Even though the current architecture of the Nodecloud is modular, some of the components have been wired up so that the entire application has now become a monolith. The idea of decomposing the architecture is backed up by the fact that people will use only a particular provider at a given instance and load all the components related to all cloud providers will be an overkill for the application. Main tasks to in this idea is to identify a modular architecture where the entire core is a separate NPM module and all the cloud providers will implement the core to develop other cloud providers such as AWS, GCP, Azure etc.
   * Mentors: TBA
   * Technologies: NodeJS, AWS, GCP
 
-2. Azure Provider
+**2. Azure Provider**
   * Microsoft Azure is a highly used cloud provider in the cloud arena. Currently, Nodecloud only supports only AWS and GCP. Students task is to implement the major services of Azure in the Nodecloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
     * VM
     * Containers
@@ -19,26 +19,26 @@ NodeCloud
   * Technologies: NodeJS, Azure
 
 
-3. Rackspace Provider
+**3. Rackspace Provider**
   * Rackspace Provider is another key provider which we are missing at the moment. Student has a bigger task to do here as Rackspace does not offer their own NodeJS SDK. What they offer is pkgcloud binding for Rackspace. Student will have to implement the NodeSDK using REST API and will have to use the developed SDK to support Rackspace provider for Nodecloud.
   * Mentors: TBA
   * Technologies: Rackspace, NodeJS, REST
 
 
-4. Digital Ocean Provider
+**4. Digital Ocean Provider**
   * 
   * Mentors: TBA
   * Technologies: 
-5. Ali-cloud Provider
+**5. Ali-cloud Provider**
   * 
   * Mentors: TBA
   * Technologies: 
-6. NodeCloud CLI tool
+**6. NodeCloud CLI tool**
   * 
   * Mentors: TBA
   * Technologies: 
 
-GoCloud
+## GoCloud
 
 1. Azure Provider
   * 
@@ -61,20 +61,20 @@ GoCloud
   * Mentors: TBA
   * Technologies: 
 
-CLocal-Google
+## CLocal-Google
 1. Emulation engine for Google Cloud
   * 
   * Mentors: TBA
   * Technologies: 
 
-CLocal-Azure
+## CLocal-Azure
 1. Emulation engine for Azure
   * 
   * Mentors: TBA
   * Technologies: 
 2. 
 
-CLocal-Ali
+## CLocal-Ali
 1. EMulation engine for AliCloud
   * 
   * Mentors: TBA
