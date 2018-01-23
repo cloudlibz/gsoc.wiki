@@ -30,11 +30,11 @@
 
 **4. Digital Ocean Provider**
   *  Digital Ocean is a key cloud provider. However current D.O. NodeJs wrapper is not actively maintaining. Therefore this project is a two part project. First you have to identify what are key components already developed in current wrapper and take necessary actions to implement the rest. Next part is using the developed SDK to implement following in the NodeCloud.
-    * VM
-    * Containers
-    * DNS
-    * Storage
-    * CDN
+      * VM
+      * Containers
+      * DNS
+      * Storage
+      * CDN
   
 * Mentors: TBA
 * Technologies:  NodeJS, Digital Ocean
