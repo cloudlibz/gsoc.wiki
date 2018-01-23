@@ -49,56 +49,55 @@
 * Mentors: TBA
 * Technologies: Golang, Azure
 
-2. Ali-cloud Provider
-  * Ali-cloud is a rising used cloud provider in the cloud arena. Currently, GoCloud only supports only AWS and GCP. Students task is to implement the major services of Ali-cloud in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
+**2. Ali-cloud Provider**
+*  Ali-cloud is a rising cloud provider in the cloud arena. Currently, GoCloud only supports only AWS and GCP. Students task is to implement the major services of Ali-cloud  in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
     * VM
     * Containers
     * DNS
     * Storage
     * CDN
+  
+* Mentors: TBA
+* Technologies: Golang, Ali-cloud 
 
-  * Mentors: TBA
-  * Technologies: golang, Ali-cloud
 
-3. Rackspace Provider
-  * Rackspace is a highly used cloud provider in the cloud arena. Currently, GoCloud only supports only AWS and GCP. Students task is to implement the major services of Rackspace in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
-    
+**3. Rackspace  Provider**
+* Rackspace is a rising cloud provider in the cloud arena. Currently, GoCloud only supports only AWS and GCP. Students task is to implement the major services of Rackspace  in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
     * VM
     * Containers
     * DNS
     * Storage
     * CDN
+  
+* Mentors: TBA
+* Technologies: Golang, Rackspace
 
-  * Mentors: TBA
-  * Technologies: 
 
-4. Digital Ocean Provider
-  *  Digital Ocean is a highly used cloud provider in the cloud arena. Currently, GoCloud only supports only AWS and GCP. Students task is to implement the major services of  Digital Ocean in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
-    
+
+**4. Digital Ocean  Provider**
+* Digital Ocean is a rising cloud provider in the cloud arena. Currently, GoCloud only supports only AWS and GCP. Students task is to implement the major services of Digital Ocean  in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
     * VM
     * Containers
     * DNS
     * Storage
     * CDN
+  
+* Mentors: TBA
+* Technologies: Golang, Digital Ocean
 
-
-  * Mentors: TBA
-  * Technologies: golang,  Digital Ocean
-
-5. Openstack
-  *  Openstack is a highly used cloud provider in the cloud arena. Currently, GoCloud only supports only AWS and GCP. Students task is to implement the major services of Openstack in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
-    
+**5. Openstack  Provider**
+* Openstack is a rising cloud provider in the cloud arena. Currently, GoCloud only supports only AWS and GCP. Students task is to implement the major services of Openstack  in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
     * VM
     * Containers
     * DNS
     * Storage
     * CDN
+  
+* Mentors: TBA
+* Technologies: Golang, Openstack
 
-  * Mentors: TBA
-  * Technologies: golang, Openstack
 
-
-5. GoCloud CLI tool
+6. GoCloud CLI tool
   * 
   * Mentors: TBA
   * Technologies: 
