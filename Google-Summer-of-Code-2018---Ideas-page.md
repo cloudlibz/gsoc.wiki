@@ -133,18 +133,13 @@
 
 ## CLocal-Google
 1. Emulation engine for Google Cloud
-  * 
+  * Google cloud provide multiple of emulators. However it does not emulate the entire cloud. In this project you are required to identify key components which does not have any emulators, and implment them. Since there are number of services, it is up to you to do the initial research and identify which components you can implement during the GSoC period. NodeJS is the prefered language for this and you will spend time with mentors implementing the specifications of Google cloud provider.
   * Mentors: TBA
-  * Technologies: 
+  * Technologies: Google Cloud, NodeJS
 
 ## CLocal-Azure
 1. Emulation engine for Azure
-  * 
+  * Azure provide emulators for CosmosDB and some cloud function related emulators. However it laks emulation capabilities for the Storage, CDN, API Gateway and many other services. Do your research and plan what are the key features which you could implement. 
   * Mentors: TBA
-  * Technologies: 
+  * Technologies: Microsoft Azure. NodeJS
 
-## CLocal-Ali
-1. EMulation engine for AliCloud
-  * 
-  * Mentors: TBA
-  * Technologies: 
