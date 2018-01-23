@@ -24,15 +24,28 @@
 
 
 **4. Digital Ocean Provider**
-  * 
-  * Mentors: TBA
-  * Technologies: 
+*  Digital Ocean is a rising cloud provider in the cloud arena. Currently, NodeJS only supports only AWS and GCP. Students task is to implement the major services of Digital Ocean  in the NodeJS. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
+    * VM
+    * Containers
+    * DNS
+    * Storage
+    * CDN
+  
+* Mentors: TBA
+* Technologies:  NodeJS, Digital Ocean
+
 
 
 **5. Ali-cloud Provider**
-  * 
-  * Mentors: TBA
-  * Technologies: 
+*  Ali-cloud is a rising cloud provider in the cloud arena. Currently, NodeJS only supports only AWS and GCP. Students task is to implement the major services of Ali-cloud  in the NodeJS. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
+    * VM
+    * Containers
+    * DNS
+    * Storage
+    * CDN
+  
+* Mentors: TBA
+* Technologies:  NodeJS, Ali-cloud 
 
 
 **6. NodeCloud CLI tool**
