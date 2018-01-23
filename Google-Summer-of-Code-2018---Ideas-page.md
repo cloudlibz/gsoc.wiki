@@ -103,7 +103,7 @@
   * Technologies: 
 
 ## rustcloud
-rustcloud is a rust library which hides differences between different cloud providers(AWS,GCP etc) APIs and allows you to manage different cloud resources through a unified and easy to use API. This project is need to develop from scratch. You have to design the architecture of rustcloud.The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
+*rustcloud is a rust library which hides differences between different cloud providers(AWS,GCP etc) APIs and allows you to manage different cloud resources through a unified and easy to use API. This project is need to develop from scratch. You have to design the architecture of rustcloud.The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
     We want to add  implementation of following services into rustcloud
     * VM
     * Containers
