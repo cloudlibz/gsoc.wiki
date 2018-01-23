@@ -1,5 +1,3 @@
-# Welcome to the Cloudlibz GSoC Ideas page!
-
 ## NodeCloud
 
 **1. Re-write the core architecture**
