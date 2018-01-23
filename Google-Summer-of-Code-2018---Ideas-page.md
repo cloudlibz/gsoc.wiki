@@ -19,6 +19,11 @@
 
 **3. Rackspace Provider**
   * Rackspace Provider is another key provider which we are missing at the moment. Student has a bigger task to do here as Rackspace does not offer their own NodeJS SDK. What they offer is pkgcloud binding for Rackspace. Student will have to implement the NodeSDK using REST API and will have to use the developed SDK to support Rackspace provider for Nodecloud.
+    * VM
+    * Containers
+    * DNS
+    * Storage
+    * CDN
   * Mentors: TBA
   * Technologies: Rackspace, NodeJS, REST
 
