@@ -1,58 +1,3 @@
-## NodeCloud
-
-**1. Re-write the core architecture**
-  * Even though the current architecture of the Nodecloud is modular, some of the components have been wired up so that the entire application has now become a monolith. The idea of decomposing the architecture is backed up by the fact that people will use only a particular provider at a given instance and load all the components related to all cloud providers will be an overkill for the application. Main tasks to in this idea is to identify a modular architecture where the entire core is a separate NPM module and all the cloud providers will implement the core to develop other cloud providers such as AWS, GCP, Azure etc.
-  * Mentors: TBA
-  * Technologies: NodeJS, AWS, GCP
-
-**2. Azure Provider**
-  * Microsoft Azure is a highly used cloud provider in the cloud arena. Currently, Nodecloud only supports only AWS and GCP. Students task is to implement the major services of Azure in the Nodecloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
-    * VM
-    * Containers
-    * DNS
-    * Storage
-    * CDN
-  
-  * Mentors: TBA
-  * Technologies: NodeJS, Azure
-
-
-**3. Rackspace Provider**
-  * Rackspace Provider is another key provider which we are missing at the moment. Student has a bigger task to do here as Rackspace does not offer their own NodeJS SDK. What they offer is pkgcloud binding for Rackspace. Student will have to implement the NodeSDK using REST API and will have to use the developed SDK to support Rackspace provider for Nodecloud.
-    * VM
-    * Containers
-    * DNS
-    * Storage
-    * CDN
-  * Mentors: TBA
-  * Technologies: Rackspace, NodeJS, REST
-
-
-**4. Digital Ocean Provider**
-  *  Digital Ocean is a key cloud provider. However current D.O. NodeJs wrapper is not actively maintaining. Therefore this project is a two part project. First you have to identify what are key components already developed in current wrapper and take necessary actions to implement the rest. Next part is using the developed SDK to implement following in the NodeCloud.
-      * VM
-      * Containers
-      * DNS
-      * Storage
-      * CDN
-  
-* Mentors: TBA
-* Technologies:  NodeJS, Digital Ocean
-
-
-
-**5. Ali-cloud Provider**
-  *  Ali-cloud is a rising cloud provider in the cloud arena. Currently, NodeJS only supports only AWS and GCP. Students task is to implement the major services of Ali-cloud  in the NodeJS. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
-
-  * Mentors: TBA
-  * Technologies:  NodeJS, Ali-cloud 
-
-
-**6. NodeCloud CLI tool**
-  * 
-  * Mentors: TBA
-  * Technologies: 
-
 ## GoCloud
 
 **1. Azure Provider**
@@ -63,7 +8,7 @@
     * Storage
     * CDN
   
-* Mentors: TBA
+* Mentors: Pratik, Rumesh
 * Technologies: Golang, Azure
 
 
@@ -75,7 +20,7 @@
     * Storage
     * CDN
   
-* Mentors: TBA
+* Mentors: Pratik, Rumesh
 * Technologies: Golang, Ali-cloud 
 
 
@@ -87,7 +32,7 @@
     * Storage
     * CDN
   
-* Mentors: TBA
+* Mentors: Tharindu, Pratik
 * Technologies: Golang, Rackspace
 
 
@@ -100,7 +45,7 @@
     * Storage
     * CDN
   
-* Mentors: TBA
+* Mentors: Tharindu, Pratik
 * Technologies: Golang, Digital Ocean
 
 **5. Openstack  Provider**
@@ -111,13 +56,65 @@
     * Storage
     * CDN
   
-* Mentors: TBA
+* Mentors: Tharindu, Pratik
 * Technologies: Golang, Openstack
 
 
-**6. GoCloud CLI tool**
+## NodeCloud
+
+**1. Re-write the core architecture**
+  * Even though the current architecture of the Nodecloud is modular, some of the components have been wired up so that the entire application has now become a monolith. The idea of decomposing the architecture is backed up by the fact that people will use only a particular provider at a given instance and load all the components related to all cloud providers will be an overkill for the application. Main tasks in this idea are to identify a modular architecture where the entire core is a separate NPM module and all the cloud providers will implement the core to develop other cloud providers such as AWS, GCP, Azure etc.
+  * Mentors: Rumesh, Pasindu
+  * Technologies: NodeJS, AWS, GCP
+
+**2. Azure Provider**
+  * Microsoft Azure is a highly used cloud provider in the cloud arena. Currently, Nodecloud only supports only AWS and GCP. Students task is to implement the major services of Azure in the Nodecloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students. Following are the key areas Nodecloud needs to be expand in Azure Provider. 
+    * VM
+    * Containers
+    * DNS
+    * Storage
+    * CDN
+  
+  * Mentors: Rumesh Pasindu
+  * Technologies: NodeJS, Azure
+
+
+**3. Rackspace Provider**
+  * Rackspace Provider is another key provider which we are missing at the moment. Student has a bigger task to do here as Rackspace does not offer their own NodeJS SDK. What they offer is pkgcloud binding for Rackspace. Student will have to implement the NodeSDK using REST API and will have to use the developed SDK to support Rackspace provider for Nodecloud.
+    * VM
+    * Containers
+    * DNS
+    * Storage
+    * CDN
+  * Mentors: Rumesh, Kasun
+  * Technologies: Rackspace, NodeJS, REST
+
+
+**4. Digital Ocean Provider**
+  *  Digital Ocean is a key cloud provider. However current D.O. NodeJs wrapper is not actively maintaining. Therefore this project is a two part project. First you have to identify what are key components already developed in current wrapper and take necessary actions to implement the rest. Next part is using the developed SDK to implement following in the NodeCloud.
+      * VM
+      * Containers
+      * DNS
+      * Storage
+      * CDN
+  
+* Mentors: Rumesh, Pasindu
+* Technologies:  NodeJS, Digital Ocean
+
+
+
+**5. Ali-cloud Provider**
+  *  Ali-cloud is a rising cloud provider in the cloud arena. Currently, NodeJS only supports only AWS and GCP. Students task is to implement the major services of Ali-cloud  in the NodeJS. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
+
+  * Mentors: Rumehs Lakindu
+  * Technologies:  NodeJS, Ali-cloud 
+
+
+**6. NodeCloud CLI tool**
+  * 
   * Mentors: TBA
   * Technologies: 
+
 
 ## Rustcloud
 **1. rustcloud Architecture**
@@ -128,7 +125,7 @@
     * Storage
     * CDN
 
-* Mentors: TBA
+* Mentors: Rumesh, Pasindu
 * Technologies: rust
 
 ## CLocal-Google
