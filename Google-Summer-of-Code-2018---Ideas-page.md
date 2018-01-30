@@ -110,12 +110,6 @@
   * Technologies:  NodeJS, Ali-cloud 
 
 
-**6. NodeCloud CLI tool**
-  * 
-  * Mentors: TBA
-  * Technologies: 
-
-
 ## Rustcloud
 **1. rustcloud Architecture**
 * rustcloud is a rust library which hides differences between different cloud providers(AWS,GCP etc) APIs and allows you to manage different cloud resources through a unified and easy to use API. This project is need to develop from scratch. You have to design the architecture of rustcloud.The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students. we want to add implantation of following services of cloud provider into rustcloud.
@@ -131,12 +125,12 @@
 ## CLocal-Google
 1. Emulation engine for Google Cloud
   * Google cloud provide multiple of emulators. However it does not emulate the entire cloud. In this project you are required to identify key components which does not have any emulators, and implment them. Since there are number of services, it is up to you to do the initial research and identify which components you can implement during the GSoC period. NodeJS is the prefered language for this and you will spend time with mentors implementing the specifications of Google cloud provider.
-  * Mentors: TBA
+  * Mentors: Rumesh, Tharindu
   * Technologies: Google Cloud, NodeJS
 
 ## CLocal-Azure
 1. Emulation engine for Azure
   * Azure provide emulators for CosmosDB and some cloud function related emulators. However it laks emulation capabilities for the Storage, CDN, API Gateway and many other services. Do your research and plan what are the key features which you could implement. 
-  * Mentors: TBA
+  * Mentors: Rumesh, Tharindu
   * Technologies: Microsoft Azure. NodeJS
 
