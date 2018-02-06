@@ -8,7 +8,7 @@
     * Storage
     * CDN
   
-* Mentors: Pratik, Rumesh
+* Mentors: Malith, Rumesh
 * Technologies: Golang, Azure
 
 
@@ -20,7 +20,7 @@
     * Storage
     * CDN
   
-* Mentors: Pratik, Rumesh
+* Mentors: Malith, Rumesh
 * Technologies: Golang, Ali-cloud 
 
 
@@ -32,7 +32,7 @@
     * Storage
     * CDN
   
-* Mentors: Tharindu, Pratik
+* Mentors: Tharindu, Malith
 * Technologies: Golang, Rackspace
 
 
@@ -45,7 +45,7 @@
     * Storage
     * CDN
   
-* Mentors: Tharindu, Pratik
+* Mentors: Tharindu, Malith
 * Technologies: Golang, Digital Ocean
 
 **5. Openstack  Provider**
@@ -56,7 +56,7 @@
     * Storage
     * CDN
   
-* Mentors: Tharindu, Pratik
+* Mentors: Tharindu, Malith
 * Technologies: Golang, Openstack
 
 
