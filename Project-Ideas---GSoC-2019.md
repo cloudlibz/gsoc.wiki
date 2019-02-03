@@ -12,13 +12,14 @@
 * Technologies: Golang, Azure
 
 
-**2. Ali-cloud Provider**
-*  Ali-cloud is a rising cloud provider in the cloud arena. Currently, GoCloud only supports only AWS and GCP. Students task is to implement the major services of Ali-cloud  in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
-    * VM
-    * Containers
-    * DNS
-    * Storage
-    * CDN
+**2. Extending Ali-cloud Provider**
+* Ali cloud is a rising cloud provider in the cloud arena. Students task is to implement the major services of Rackspace in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
+    * Serverless
+    * Database 
+    * Machine Learning
+    * Analytics
+    * Notification Service 
+    * Stream Data Processing 
   
 * Mentors: Pratik
 * Technologies: Golang, Ali-cloud 
@@ -37,16 +38,62 @@
 
 
 
-**4. Digital Ocean  Provider**
-* Digital Ocean is a rising cloud provider in the cloud arena. Currently, GoCloud only supports only AWS and GCP. Students task is to implement the major services of Digital Ocean  in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
+**4.Extending Digital Ocean  Provider**
+* Digital Ocean cloud is a rising cloud provider in the cloud arena. Students task is to implement the major services of Rackspace in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
+    * Serverless
+    * Database 
+    * Machine Learning
+    * Analytics
+    * Notification Service 
+    * Stream Data Processing 
+  
+* Mentors: Tharindu, Malith
+* Technologies: Golang, Digital Ocean
+
+
+**5. Extending AWS and GCP cloud Provider **
+* AWS and GCP a rising cloud provider in the cloud arena. Currently, GoCloud only supports only AWS and GCP. Students task is to implement the major services of Rackspace in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
+
+    * Speech
+    * Vision  
+    * Natural Language Processing
+    * Translation
+    * Logging
+    * Monitoring
+    * Video Intelligence
+
+  
+* Mentors: Pratik
+* Technologies: Golang,AWS,GCP
+
+
+**6. Openstack Provider **
+*  Openstack is a rising cloud provider in the cloud arena. Students task is to implement the major services of Rackspace in the GoCloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students.
+
     * VM
     * Containers
     * DNS
     * Storage
     * CDN
+
   
-* Mentors: Tharindu, Malith
-* Technologies: Golang, Digital Ocean
+* Mentors: Pratik
+* Technologies: Golang,OpenStack
+
+
+**7. rustcloud  : rustcloud Architecture **
+*  rustcloud is a rust library which hides differences between different cloud providers(AWS,GCP etc) APIs and allows you to manage different cloud resources through a unified and easy to use API. This project is need to develop from scratch. You have to design the architecture of rustcloud. The student will have to discuss with mentors for the potential project scope as implementing entire provider will be a bigger task and may require multiple students. we want to add implantation of following services of cloud provider into rustcloud.
+
+    * VM
+    * Containers
+    * DNS
+    * Storage
+    * CDN
+
+  
+* Mentors: Pratik
+* Technologies: Golang,OpenStack
+
 
 ## NodeCloud
 
