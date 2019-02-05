@@ -136,5 +136,13 @@
 * Mentors: Rumesh, Rajika
 * Technologies:  NodeJS, Digital Ocean
 
+## Clocal-GCP
+**1. Clocal GCP Core**
+  *  Clocal GCP can be separated into core CLI application and a list of providers. Currently it resides in the same repository but having separate docker containers. Student can discuss the best approaches with the mentors and start implementing. What is expected is a well written CLI application which can be integrated with plugins. For an example a user can install the clocal GCP cli application and add separate plugins as necessary. example : Cloud Function plugin. This task involves creating the core CLI application and converting existing cloud emulation services to plugins. And adding the below services as plugins.
+     * Cloud SQL
+     * App Engine 
+
+* Mentors: Rumesh, Dilantha
+* Technologies: NodeJS, Docker, Google Cloud Platform
 
 
