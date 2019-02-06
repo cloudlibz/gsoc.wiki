@@ -145,4 +145,16 @@
 * Mentors: Rumesh, Dilantha
 * Technologies: NodeJS, Docker, Google Cloud Platform
 
+**2. Clocal GCP Services**
+  *  Here the task is to implement the emulation services for below Google Cloud platform products. These has to be implemented as individual services as docker containers, so that in a later phase these will be used as plugins for clocal gcp core CLI application. And students are free to choose the technology stack they are most familiar with to implement the emulation service though NodeJS and python are preferred. 
+     * Compute Engine
+     * BigQuery
+     * Cloud Endpoints
+     * Cloud Pub/Sub
+     * Cloud Datastore
+     * Cloud IAM
+
+* Mentors: Rumesh, Dilantha
+* Technologies: NodeJS, Docker, Google Cloud Platform
+
 
