@@ -20,13 +20,14 @@
   * Deliverables
 
 3. Your project timeline
-  * Include weekly breakdown of the tasks
+  * Include a weekly breakdown of the tasks
 
-4. Personal Projects
+4. Your contributions to Cloudlibz.
+  * include community activities such as mails, code contributions, and everything.
+
+5. Personal Projects
   * List projects which you have developed using the technologies required for this project.
 
-5. General Open source contributions.
-  * List down all the open source contributions you have made.
+6. General Open source contributions.
+  * List down all the open-source contributions you have made.
 
-6. Your contributions to Cloudlibz.
-  * include community activities such as mails, code contributions and everything.
